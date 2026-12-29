@@ -1,0 +1,5 @@
+{
+  "name": "Signal Desk",
+  "description": "Real-time trading signal monitor and R-multiple performance dashboard with equity curve, pair statistics, and WIN/LOSS outcome tracking.",
+  "requestFramePermissions": []
+}
